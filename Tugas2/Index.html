@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas 2 - Kalkulator Operasi Matematika</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Kalkulator Matematika</h1>
+        <p class="subtitle">Hitung operasi dasar dengan mudah</p>
+
+        <div class="input-section">
+          <input type="number" id="num1" placeholder="Masukkan angka pertama" />
+          <input type="number" id="num2" placeholder="Masukkan angka kedua" />
+        </div>
+
+        <button id="hitungBtn" class="calculate-btn">Hitung</button>
+
+        <div id="errorMsg" class="error-message"></div>
+
+        <div id="resultsContainer" class="results-container">
+          <div class="result-item">
+            <span class="label">Penjumlahan</span>
+            <span class="value" id="addition">-</span>
+          </div>
+          <div class="result-item">
+            <span class="label">Pengurangan</span>
+            <span class="value" id="subtraction">-</span>
+          </div>
+          <div class="result-item">
+            <span class="label">Perkalian</span>
+            <span class="value" id="multiplication">-</span>
+          </div>
+          <div class="result-item">
+            <span class="label">Pembagian</span>
+            <span class="value" id="division">-</span>
+          </div>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

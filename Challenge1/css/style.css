@@ -1,0 +1,242 @@
+/* global */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #fff5f0 0%, #f0e6ff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 1rem;
+}
+
+.card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.7s ease-out;
+}
+
+.card h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.8rem;
+  color: #333;
+  font-weight: 700;
+}
+
+.card .subtitle {
+  margin: 0 0 2rem 0;
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 400;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-field,
+.operator-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-field label,
+.operator-field label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.input-field input,
+.operator-field select {
+  padding: 0.9rem 1rem;
+  border: 2px solid #e8e8e8;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+  color: #333;
+  transition:
+    border-color 0.3s,
+    background 0.3s;
+}
+
+.input-field input:focus,
+.operator-field select:focus {
+  outline: none;
+  border-color: #b88dd9;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(184, 141, 217, 0.1);
+}
+
+.operator-field select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23666' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  padding-right: 2.5rem;
+}
+
+.error-message {
+  min-height: 1.2rem;
+  color: #e74c3c;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  display: none;
+}
+
+.error-message.show {
+  display: block;
+  animation: slideDown 0.3s ease-out;
+}
+
+.hitung-btn {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #b88dd9 0%, #9f7bbe 100%);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  margin-bottom: 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.hitung-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(184, 141, 217, 0.4);
+}
+
+.hitung-btn:active {
+  transform: translateY(0);
+}
+
+.result-container {
+  min-height: 80px;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+}
+
+.result-container.show {
+  opacity: 1;
+}
+
+.result-box {
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e8d5f2 0%, #f0e6ff 100%);
+  border: 2px solid #d8b8e8;
+  animation: slideUp 0.5s ease-out;
+}
+
+.result-text {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #5c3d7a;
+  text-align: center;
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: transparent;
+  color: #666;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+  font-family: "Poppins", sans-serif;
+}
+
+.reset-btn:hover {
+  background: #f8f8f8;
+  border-color: #b88dd9;
+  color: #b88dd9;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.8rem;
+  }
+
+  .card h1 {
+    font-size: 1.5rem;
+  }
+
+  .card .subtitle {
+    font-size: 0.85rem;
+  }
+
+  .input-group {
+    gap: 1rem;
+  }
+
+  .result-text {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Challenge 3 - Tebak Angka</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Tebak Angka</h1>
+        <p class="subtitle">Pilih angka antara 1 sampai 10</p>
+
+        <div class="input-group">
+          <label for="guessInput">Angka Anda:</label>
+          <input
+            type="number"
+            id="guessInput"
+            min="1"
+            max="10"
+            placeholder="1 - 10"
+          />
+        </div>
+
+        <button id="guessBtn" class="btn primary-btn">Tebak</button>
+        <button id="resetBtn" class="btn secondary-btn">Main Lagi</button>
+
+        <p id="message" class="message"></p>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

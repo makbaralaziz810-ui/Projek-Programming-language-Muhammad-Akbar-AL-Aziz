@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas 4 - Penentu Grade Nilai</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Penentu Grade Nilai</h1>
+        <p class="subtitle">Masukkan nilai untuk mengetahui grade Anda</p>
+
+        <div class="input-wrapper">
+          <label for="nilaiInput">Nilai (0-100):</label>
+          <input
+            type="number"
+            id="nilaiInput"
+            placeholder="Masukkan nilai..."
+            min="0"
+            max="100"
+          />
+        </div>
+
+        <div id="errorMsg" class="error-message"></div>
+
+        <button id="tentukBtn" class="tentuk-btn">Tentukan Grade</button>
+
+        <div id="resultContainer" class="result-container">
+          <div id="gradeBox" class="grade-box">
+            <span id="gradeLetter" class="grade-letter"></span>
+            <p id="gradeDesc" class="grade-desc"></p>
+          </div>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

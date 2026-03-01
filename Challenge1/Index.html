@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Challenge 1 - Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Kalkulator Sederhana</h1>
+        <p class="subtitle">Hitung operasi matematika dengan mudah</p>
+
+        <div class="input-group">
+          <div class="input-field">
+            <label for="angka1">Angka Pertama:</label>
+            <input type="number" id="angka1" placeholder="Masukkan angka..." />
+          </div>
+
+          <div class="operator-field">
+            <label for="operator">Operator:</label>
+            <select id="operator">
+              <option value="+">+ (Tambah)</option>
+              <option value="-">- (Kurang)</option>
+              <option value="*">× (Kali)</option>
+              <option value="/">÷ (Bagi)</option>
+            </select>
+          </div>
+
+          <div class="input-field">
+            <label for="angka2">Angka Kedua:</label>
+            <input type="number" id="angka2" placeholder="Masukkan angka..." />
+          </div>
+        </div>
+
+        <div id="errorMsg" class="error-message"></div>
+
+        <button id="hitungBtn" class="hitung-btn">Hitung</button>
+
+        <div id="resultContainer" class="result-container">
+          <div id="resultBox" class="result-box">
+            <p id="resultText" class="result-text"></p>
+          </div>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
